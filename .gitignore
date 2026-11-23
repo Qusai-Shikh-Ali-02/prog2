@@ -1,0 +1,10 @@
+# Build-Ordner von CLion (wird auf jedem Rechner neu erzeugt)
+cmake-build-*/
+
+# CLion-Einstellungen (sind pro Rechner verschieden)
+.idea/
+
+# Kompilierte Programme
+*.exe
+*.o
+*.obj
