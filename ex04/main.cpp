@@ -6,9 +6,9 @@
 using namespace std;
 
 int main() {
-    vector<double> numbers = {1.0, 2.0, 3.0, 4.0, 5.0,};
+    //vector<double> numbers = {1.0, 2.0, 3.0, 4.0, 5.0,};
 
-    cout << "numbers1" << endl;
+    /* cout << "numbers1" << endl;
     summary(numbers);
 
     vector<double> numbers2 = {80, 76, 70, 60, 40,};
@@ -21,8 +21,27 @@ int main() {
     cout << "Covariance " << covariance(numbers, numbers2) << endl;
 
     cout << endl;
-    cout << "correlation" <<correlation(numbers , numbers2) << endl;
+    cout << "correlation" <<correlation(numbers , numbers2) << endl; */
 
+    vector<double> numbers;
+    vector<double> numbers2;
+    double zahl1;
+    double zahl2;
+
+    cout << "bitte hier zahlen eingeben" << endl;
+    while (cin >> zahl1 >> zahl2) {
+        numbers.push_back(zahl1);
+        numbers2.push_back(zahl2);
+    }
+    summary(numbers);
+    summary(numbers2);
+
+    if (numbers.size() == numbers2.size()) {
+        cout << " correlation " << correlation(numbers, numbers2) << endl;
+    }else {
+        cout << "liste unterchiedlich lang" << endl;
+
+    }
 
     return 0;
 }

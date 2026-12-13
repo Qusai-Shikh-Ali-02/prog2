@@ -1,6 +1,7 @@
 
 #include "funcions2.h"
 #include <cmath>
+#include <coroutine>
 #include <iostream>
 using namespace std;
 
@@ -53,7 +54,6 @@ void summary(const std::vector<double> &v) {
 }
 
 double covariance(const std::vector<double> &x, const std::vector<double> &y) {
-
     double mx = mean(x);
     double my = mean(y);
     double s = 0;
@@ -64,8 +64,8 @@ double covariance(const std::vector<double> &x, const std::vector<double> &y) {
 
     }
 
-return s / x.size();
-
+    return s / x.size();
+}
 
     double correlation(const std::vector<double> &x, const std::vector<double> &y) {
 
@@ -73,5 +73,3 @@ return s / x.size();
 
 
     }
-
-}
