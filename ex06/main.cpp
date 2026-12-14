@@ -33,7 +33,7 @@ int main(int argc, char *argv[]) {
             double s = eintrag.second;
             double mittelwiert = s / anzahl[k];
 
-            cout << k << " " << mittelwiert << endl;
+            cout << k << " " << mittelwiert << " " << anzahl[k] << endl;
         }
     return 0;
     }
